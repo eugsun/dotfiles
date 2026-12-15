@@ -1,8 +1,4 @@
-tap "antoniorodr/memo"
 tap "d12frosted/emacs-plus"
-tap "hashicorp/tap"
-tap "homebrew/services"
-tap "plaid/plaid-cli", trusted: { formulae: ["plaid"] }
 tap "steipete/tap"
 # Tool for generating GNU Standards-compliant Makefiles
 brew "automake"
@@ -87,11 +83,7 @@ brew "openai-whisper"
 # Development kit for the Java programming language
 brew "openjdk"
 # Development kit for the Java programming language
-brew "openjdk@11"
-# Development kit for the Java programming language
 brew "openjdk@17"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@1.1"
 # Password manager
 brew "pass"
 # Interpreted, interactive, object-oriented programming language
@@ -118,8 +110,6 @@ brew "zlib"
 brew "zoxide"
 # Modern Go client + CLI for the Google Places API (New)
 brew "steipete/tap/goplaces"
-# GPU-accelerated terminal emulator
-cask "alacritty"
 # Memory training application
 cask "anki"
 # E-books management software
@@ -131,8 +121,6 @@ cask "d12frosted/emacs-plus/emacs-plus-app"
 cask "ghostty"
 # Free and open-source image editor
 cask "gimp"
-# JDK from Oracle
-cask "oracle-jdk"
 # Instant messaging application focusing on security
 cask "signal"
 # Messaging app with a focus on speed and security
