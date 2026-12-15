@@ -28,15 +28,7 @@ function cdn {
 }
 
 function l {
-    ls -lth --color $1 | more
-}
-
-function logk {
-    if [ $# -ne 1 ]; then
-        echo "logp <tomcat log's keyword>"
-        return
-    fi
-    tail -f $CATALINA_HOME/logs/*$1*.log
+    ls -lth --color $1
 }
 
 function checkout {
@@ -109,4 +101,8 @@ function check_nginx {
 
 function pushself {
     git rev-parse --abbrev-ref HEAD | xargs git push -u origin
+}
+
+function pyright_poetry {
+    poetry env info -p | read -r d; printf '{\n  "venvPath": "%s",\n  "venv": "%s"\n}\n' "$(dirname "$d")" "$(basename "$d")" > pyrightconfig.json
 }

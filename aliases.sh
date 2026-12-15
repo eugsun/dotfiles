@@ -26,3 +26,5 @@ fi
 
 alias poet="poetry run"
 alias svpn="sudo surfshark-vpn"
+alias sshclaw="ssh -i ~/.ssh/assistant_hetzner eugsun@5.78.183.249"
+alias c="claude --dangerously-skip-permissions"
