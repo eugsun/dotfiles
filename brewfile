@@ -1,0 +1,147 @@
+tap "antoniorodr/memo"
+tap "d12frosted/emacs-plus"
+tap "hashicorp/tap"
+tap "homebrew/services"
+tap "plaid/plaid-cli", trusted: { formulae: ["plaid"] }
+tap "steipete/tap"
+# Tool for generating GNU Standards-compliant Makefiles
+brew "automake"
+# Cross-platform make
+brew "cmake"
+# GNU File, Shell, and Text utilities
+brew "coreutils"
+# Simple, fast and user-friendly alternative to find
+brew "fd"
+# Play, record, convert, and stream select audio and video codecs
+brew "ffmpeg"
+# Command-line fuzzy finder written in Go
+brew "fzf"
+# GNU compiler collection
+brew "gcc"
+# GitHub command-line tool
+brew "gh"
+# OpenType text shaping engine
+brew "harfbuzz"
+# Framework for layout and rendering of i18n text
+brew "pango"
+# OCR (Optical Character Recognition) engine
+brew "tesseract"
+# Interpreter for PostScript and PDF
+brew "ghostscript"
+# Library to load and enumerate PKCS#11 modules
+brew "p11-kit"
+# GNU Transport Layer Security (TLS) Library
+brew "gnutls"
+# Assuan IPC Library
+brew "libassuan"
+# X.509 and CMS library
+brew "libksba"
+# Passphrase entry dialog utilizing the Assuan protocol
+brew "pinentry"
+# GNU Privacy Guard (OpenPGP)
+brew "gnupg"
+# Open source programming language to build simple/reliable/efficient software
+brew "go"
+# Agent multiplexer that lives in your terminal
+brew "herdr"
+# ISO/IEC 23008-12:2017 HEIF file format decoder and encoder
+brew "libheif"
+# Tools and libraries to manipulate images in select formats
+brew "imagemagick"
+# Git-compatible distributed version control system
+brew "jj"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# Swiss-army knife of markup format conversion
+brew "pandoc"
+# Interactive environments for writing and running code
+brew "jupyterlab", link: false
+# Handy way to save and run project-specific commands
+brew "just"
+# Subtitle renderer for the ASS/SSA subtitle format
+brew "libass"
+# Asynchronous event library
+brew "libevent"
+# JIT library for the GNU compiler collection
+brew "libgccjit"
+# Light HTTP/1.1 server library
+brew "libmicrohttpd"
+# Reliable Internet Stream Transport (RIST)
+brew "librist"
+# Library to render SVG files using Cairo
+brew "librsvg"
+# Access large language models from the command-line
+brew "llm"
+# Next-gen compiler infrastructure
+brew "llvm"
+# Ambitious Vim-fork focused on extensibility and agility
+brew "neovim"
+# Port scanning utility for large networks
+brew "nmap"
+# Manage multiple Node.js versions
+brew "nvm"
+# Create, run, and share large language models (LLMs)
+brew "ollama"
+# General-purpose speech recognition model
+brew "openai-whisper"
+# Development kit for the Java programming language
+brew "openjdk"
+# Development kit for the Java programming language
+brew "openjdk@11"
+# Development kit for the Java programming language
+brew "openjdk@17"
+# Cryptography and SSL/TLS Toolkit
+brew "openssl@1.1"
+# Password manager
+brew "pass"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.11"
+# Search tool like grep and The Silver Searcher
+brew "ripgrep"
+# Powerful, clean, object-oriented scripting language
+brew "ruby", link: false
+# Cross-shell prompt for astronauts
+brew "starship"
+# Multi-modal AI tool to extract and summarize content
+brew "summarize"
+# Validating, recursive, caching DNS resolver
+brew "unbound"
+# Internet file retriever
+brew "wget"
+# Generate your Xcode project from a spec file and your folder structure
+brew "xcodegen"
+# Pluggable terminal workspace, with terminal multiplexer as the base feature
+brew "zellij"
+# General-purpose lossless data-compression library
+brew "zlib"
+# Shell extension to navigate your filesystem faster
+brew "zoxide"
+# Modern Go client + CLI for the Google Places API (New)
+brew "steipete/tap/goplaces"
+# GPU-accelerated terminal emulator
+cask "alacritty"
+# Memory training application
+cask "anki"
+# E-books management software
+cask "calibre"
+# App to build and share containerised applications and microservices
+cask "docker-desktop"
+cask "d12frosted/emacs-plus/emacs-plus-app"
+# Terminal emulator that uses platform-native UI and GPU acceleration
+cask "ghostty"
+# Free and open-source image editor
+cask "gimp"
+# JDK from Oracle
+cask "oracle-jdk"
+# Instant messaging application focusing on security
+cask "signal"
+# Messaging app with a focus on speed and security
+cask "telegram"
+# Multiplayer code editor
+cask "zed"
+# Video communication and virtual meeting platform
+cask "zoom"
+go "golang.org/x/tools/gopls"
+uv "nano-pdf"
+npm "corepack"
+npm "openclaw"
