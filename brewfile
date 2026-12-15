@@ -1,5 +1,5 @@
 tap "d12frosted/emacs-plus"
-tap "steipete/tap"
+tap "openclaw/tap"
 # Tool for generating GNU Standards-compliant Makefiles
 brew "automake"
 # Cross-platform make
@@ -109,7 +109,7 @@ brew "zlib"
 # Shell extension to navigate your filesystem faster
 brew "zoxide"
 # Modern Go client + CLI for the Google Places API (New)
-brew "steipete/tap/goplaces"
+brew "openclaw/tap/goplaces"
 # Memory training application
 cask "anki"
 # E-books management software
